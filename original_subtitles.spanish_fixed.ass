@@ -1,0 +1,296 @@
+[Script Info]
+Title: Spanish Subtitles
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.40,0:00:02.69,Default,,0,0,0,,Hice las meditaciones del Dr. Joe Dispens
+Dialogue: 0,0:00:02.79,0:00:05.34,Default,,0,0,0,,cada mañana durante dos años. Y
+Dialogue: 0,0:00:05.44,0:00:08.22,Default,,0,0,0,,luego revisaba mi cuenta bancaria como
+Dialogue: 0,0:00:08.32,0:00:10.93,Default,,0,0,0,,revisando los precios de las criptomonedas como seis veces
+Dialogue: 0,0:00:11.03,0:00:13.82,Default,,0,0,0,,Pero
+Dialogue: 0,0:00:13.91,0:00:17.25,Default,,0,0,0,,me mantuve más pobre, más ansioso, más
+Dialogue: 0,0:00:17.35,0:00:19.09,Default,,0,0,0,,desesperado porque estaba haciendo mis
+Dialogue: 0,0:00:19.19,0:00:21.25,Default,,0,0,0,,meditaciones completamente mal. Cometí
+Dialogue: 0,0:00:21.35,0:00:24.05,Default,,0,0,0,,cinco errores masivos. Y si tú también
+Dialogue: 0,0:00:24.16,0:00:25.97,Default,,0,0,0,,has estado meditando pero no has visto
+Dialogue: 0,0:00:26.07,0:00:27.49,Default,,0,0,0,,resultados,
+Dialogue: 0,0:00:27.59,0:00:29.09,Default,,0,0,0,,probablemente estás cometiendo los mismos
+Dialogue: 0,0:00:29.19,0:00:31.73,Default,,0,0,0,,errores también. Asi que déjame mostrarte exactamente
+Dialogue: 0,0:00:31.83,0:00:33.89,Default,,0,0,0,,qué estaba haciendo mal y más
+Dialogue: 0,0:00:34.00,0:00:36.78,Default,,0,0,0,,importantemente cómo hacerlo bien para que
+Dialogue: 0,0:00:36.88,0:00:38.93,Default,,0,0,0,,puedas superar estos errores y no
+Dialogue: 0,0:00:39.03,0:00:42.69,Default,,0,0,0,,desperdiciar 2 años de tu vida. Entonces el
+Dialogue: 0,0:00:42.79,0:00:45.74,Default,,0,0,0,,primer error que cometí fue obsesionarme con
+Dialogue: 0,0:00:45.84,0:00:49.25,Default,,0,0,0,,hacerlo perfectamente. Hacerlo perfecto
+Dialogue: 0,0:00:49.35,0:00:52.05,Default,,0,0,0,,bien. Espera, ¿estoy respirando bien?
+Dialogue: 0,0:00:52.15,0:00:55.01,Default,,0,0,0,,¿Debería ser más profundo? ¿Mi espina
+Dialogue: 0,0:00:55.11,0:00:57.33,Default,,0,0,0,,¿está lo suficientemente recta? ¿Qué era lo que dijo Joey sobre la glándula pineal
+Dialogue: 0,0:00:57.43,0:00:58.93,Default,,0,0,0,,de nuevo? ¿Y quizás reconoces este patrón que estás analizando constantemente
+Dialogue: 0,0:00:59.03,0:01:00.77,Default,,0,0,0,,si lo estás haciendo bien o no. Y por lo tanto estás completamente
+Dialogue: 0,0:01:00.87,0:01:02.21,Default,,0,0,0,,en tu cabeza en lugar de en tu corazón. Así que
+Dialogue: 0,0:01:02.32,0:01:04.05,Default,,0,0,0,,piensa en ello. El Dr. Joe habla sobre
+Dialogue: 0,0:01:04.15,0:01:06.30,Default,,0,0,0,,cambiar de pensar a sentir, de analizar a experimentar. Así que aquí está
+Dialogue: 0,0:01:06.40,0:01:10.14,Default,,0,0,0,,lo que cambió todo para mí y lo que es realmente importante. Dejé de tratar
+Dialogue: 0,0:01:10.23,0:01:12.05,Default,,0,0,0,,de ser perfecto y comencé a tratar la meditación como un experimento.
+Dialogue: 0,0:01:12.15,0:01:14.94,Default,,0,0,0,,No hay correcto ni incorrecto.
+Dialogue: 0,0:01:15.04,0:01:17.65,Default,,0,0,0,,No hay fracaso. No hay nada que tengas que lograr. Solo hay un experimento en este momento.
+Dialogue: 0,0:01:17.75,0:01:19.65,Default,,0,0,0,,Algunos días mi meditación se siente mágica. Pero otros días
+Dialogue: 0,0:01:19.75,0:01:22.37,Default,,0,0,0,,mi meditación se siente normal. Entonces, ¿qué cambió?
+Dialogue: 0,0:01:22.47,0:01:24.62,Default,,0,0,0,,Dejé de tratar de ser perfecto y comencé
+Dialogue: 0,0:01:24.71,0:01:27.26,Default,,0,0,0,,a tratar la meditación como un experimento, sin nada que alcanzar.
+Dialogue: 0,0:01:27.35,0:01:29.65,Default,,0,0,0,,No hay acierto ni error.
+Dialogue: 0,0:01:29.75,0:01:31.90,Default,,0,0,0,,No hay fracaso. No hay nada que debas alcanzar.
+Dialogue: 0,0:01:32.00,0:01:34.62,Default,,0,0,0,,Solo hay un experimento en este momento, y es el presente.
+Dialogue: 0,0:01:34.71,0:01:37.74,Default,,0,0,0,,Algunos días mi meditación se siente mágica,
+Dialogue: 0,0:01:37.84,0:01:40.54,Default,,0,0,0,,pero otros días mi meditación se siente como cualquier otra cosa.
+Dialogue: 0,0:01:40.64,0:01:42.94,Default,,0,0,0,,mi mente siempre divaga. Y tú sabes
+Dialogue: 0,0:01:43.04,0:01:45.97,Default,,0,0,0,,¿qué? Ambas son perfectamente bien. El segundo
+Dialogue: 0,0:01:46.07,0:01:49.01,Default,,0,0,0,,error lo que ahora llamo el anti-
+Dialogue: 0,0:01:49.11,0:01:50.29,Default,,0,0,0,,efecto Super Mario.
+Dialogue: 0,0:01:50.39,0:01:52.29,Default,,0,0,0,,>> El efecto Super Mario es básicamente como
+Dialogue: 0,0:01:52.39,0:01:53.97,Default,,0,0,0,,nadie juega a Super Mario Brothers
+Dialogue: 0,0:01:54.07,0:01:55.42,Default,,0,0,0,,o algún videojuego por primera vez,
+Dialogue: 0,0:01:55.51,0:01:57.10,Default,,0,0,0,,cae en un pozo y es como: "Oh, dios mío,
+Dialogue: 0,0:01:57.20,0:01:59.50,Default,,0,0,0,,caí en un pozo. Fracasé. Qué
+Dialogue: 0,0:01:59.59,0:02:01.10,Default,,0,0,0,,vergüenza. No quiero jugar este
+Dialogue: 0,0:02:01.20,0:02:03.26,Default,,0,0,0,,juego de nuevo." Estás como: "No, bueno,
+Dialogue: 0,0:02:03.35,0:02:04.69,Default,,0,0,0,,maldita sea. Hay un pozo justo ahí.
+Dialogue: 0,0:02:04.79,0:02:05.90,Default,,0,0,0,,Okay, la próxima vez voy a ir un poco
+Dialogue: 0,0:02:06.00,0:02:07.90,Default,,0,0,0,,más rápido, saltar un poco antes."
+Dialogue: 0,0:02:08.00,0:02:09.81,Default,,0,0,0,,aprendes inmediatamente del fracaso y
+Dialogue: 0,0:02:09.91,0:02:12.21,Default,,0,0,0,,estás como emocionado de intentarlo de nuevo.
+Dialogue: 0,0:02:12.31,0:02:14.53,Default,,0,0,0,,y así que esa es muy mucho mi filosofía.
+Dialogue: 0,0:02:14.63,0:02:16.46,Default,,0,0,0,,Si puedes convertir tus desafíos y pensar
+Dialogue: 0,0:02:16.56,0:02:19.42,Default,,0,0,0,,en ellos como si fueran un videojuego,
+Dialogue: 0,0:02:19.52,0:02:21.90,Default,,0,0,0,,puedes aprender mucho más. Puedes tener más éxito
+Dialogue: 0,0:02:22.00,0:02:23.74,Default,,0,0,0,,divertirme mientras lo hago. Quiero
+Dialogue: 0,0:02:23.84,0:02:26.21,Default,,0,0,0,,manifestar más dinero. Quiero sentirme menos
+Dialogue: 0,0:02:26.31,0:02:29.09,Default,,0,0,0,,ansioso. Quiero atraer a mi relación ideal
+Dialogue: 0,0:02:29.19,0:02:32.21,Default,,0,0,0,,Pero luego cuando no veía resultados inmediatos después de la meditación,
+Dialogue: 0,0:02:32.31,0:02:34.77,Default,,0,0,0,,sentía que había fallado, que estaba haciendo algo mal.
+Dialogue: 0,0:02:34.87,0:02:37.90,Default,,0,0,0,,Porque seamos honestos, vivimos en una sociedad donde
+Dialogue: 0,0:02:38.00,0:02:40.46,Default,,0,0,0,,la gratificación instantánea es muy normal.
+Dialogue: 0,0:02:40.56,0:02:42.46,Default,,0,0,0,,Así que después de cada meditación, entonces revisaba
+Dialogue: 0,0:02:42.56,0:02:44.70,Default,,0,0,0,,inmediatamente en mi cuerpo si sentía algún cambio. ¿Hay algo diferente? ¿Sucedió
+Dialogue: 0,0:02:44.80,0:02:47.49,Default,,0,0,0,,algún cambio? ¿Dónde están mis resultados? Así que en ese momento estaba tratando
+Dialogue: 0,0:02:47.59,0:02:50.21,Default,,0,0,0,,de forzar los resultados en lugar de permitir que el proceso estuviera allí.
+Dialogue: 0,0:02:50.31,0:02:53.34,Default,,0,0,0,,Lo divertido es que en el estudio descubrieron que cuando las personas veían el fracaso
+Dialogue: 0,0:02:53.43,0:02:55.81,Default,,0,0,0,,como solo una parte del juego, y no como un fracaso en sí,
+Dialogue: 0,0:02:55.91,0:02:58.93,Default,,0,0,0,,eran un 68% más
+Dialogue: 0,0:02:59.03,0:03:01.58,Default,,0,0,0,,capaces de avanzar.
+Dialogue: 0,0:03:01.68,0:03:05.09,Default,,0,0,0,,Lo cómico es que
+Dialogue: 0,0:03:05.19,0:03:07.09,Default,,0,0,0,,en el estudio encontraron que cuando la gente veía el fracaso
+Dialogue: 0,0:03:07.19,0:03:09.09,Default,,0,0,0,,solo como parte del juego, no como un fracaso real,
+Dialogue: 0,0:03:09.19,0:03:11.34,Default,,0,0,0,,eran un 68% más capaces
+Dialogue: 0,0:03:11.43,0:03:14.30,Default,,0,0,0,,de tener éxito.
+Dialogue: 0,0:03:14.40,0:03:17.41,Default,,0,0,0,,probable tener éxito. Pero yo estaba haciendo lo
+Dialogue: 0,0:03:17.51,0:03:19.49,Default,,0,0,0,,opuesto. Cuando miro hacia atrás, yo estaba
+Dialogue: 0,0:03:19.59,0:03:21.26,Default,,0,0,0,,tratando la manifestación más como un
+Dialogue: 0,0:03:21.36,0:03:23.34,Default,,0,0,0,,microondas. Pongo mi comida durante 5
+Dialogue: 0,0:03:23.43,0:03:26.53,Default,,0,0,0,,minutos y espero resultados instantáneos y
+Dialogue: 0,0:03:26.63,0:03:28.30,Default,,0,0,0,,incluso me frustraba cuando nada
+Dialogue: 0,0:03:28.40,0:03:30.93,Default,,0,0,0,,salió caliente y listo. Esta es la
+Dialogue: 0,0:03:31.03,0:03:33.02,Default,,0,0,0,,parte donde tienes que reprogramar tu
+Dialogue: 0,0:03:33.12,0:03:34.77,Default,,0,0,0,,cerebro. Esta es la parte más importante
+Dialogue: 0,0:03:34.87,0:03:37.41,Default,,0,0,0,,porque habrá días absolutos en los que
+Dialogue: 0,0:03:37.51,0:03:39.74,Default,,0,0,0,,dudarás de ti mismo y dudarás
+Dialogue: 0,0:03:39.84,0:03:42.13,Default,,0,0,0,,de todo el asunto de la meditación. Lo único
+Dialogue: 0,0:03:42.23,0:03:44.53,Default,,0,0,0,,que debes hacer en ese momento es
+Dialogue: 0,0:03:44.63,0:03:48.30,Default,,0,0,0,,permanecer dentro. Así que lo que hice y cambié
+Dialogue: 0,0:03:48.40,0:03:51.02,Default,,0,0,0,,en lugar de ver la meditación como ¿funcionó
+Dialogue: 0,0:03:51.12,0:03:53.74,Default,,0,0,0,,o no, la vi más como subir de nivel
+Dialogue: 0,0:03:53.84,0:03:56.30,Default,,0,0,0,,en un videojuego. Nivel uno, puedes
+Dialogue: 0,0:03:56.40,0:03:58.93,Default,,0,0,0,,enfocarte durante 5 segundos antes de que
+Dialogue: 0,0:03:59.03,0:04:01.33,Default,,0,0,0,,tu mente comience a divagar. Y el nivel cinco es
+Dialogue: 0,0:04:01.43,0:04:03.81,Default,,0,0,0,,puedes enfocarte durante más de 30 segundos. Y
+Dialogue: 0,0:04:03.91,0:04:06.69,Default,,0,0,0,,luego, si llegas al nivel 20, puedes
+Dialogue: 0,0:04:06.79,0:04:08.85,Default,,0,0,0,,caer en un estado meditativo profundo en
+Dialogue: 0,0:04:08.95,0:04:11.41,Default,,0,0,0,,menos de un minuto. Y verás que
+Dialogue: 0,0:04:11.51,0:04:13.81,Default,,0,0,0,,cambiará todo cuando lo veas así,
+Dialogue: 0,0:04:13.91,0:04:15.90,Default,,0,0,0,,el tercer error que estaba cometiendo era
+Dialogue: 0,0:04:16.00,0:04:18.29,Default,,0,0,0,,ser completamente inconsistente porque no
+Dialogue: 0,0:04:18.39,0:04:21.09,Default,,0,0,0,,podía ver progreso a corto plazo. Así que
+Dialogue: 0,0:04:21.19,0:04:22.45,Default,,0,0,0,,puedes pensar en ello como construir una
+Dialogue: 0,0:04:22.56,0:04:24.29,Default,,0,0,0,,casa. No pones la base el lunes y
+Dialogue: 0,0:04:24.39,0:04:26.62,Default,,0,0,0,,esperas que la mitad de la casa esté
+Dialogue: 0,0:04:26.72,0:04:29.09,Default,,0,0,0,,construida el martes, ¿verdad? Pero eso
+Dialogue: 0,0:04:29.19,0:04:30.62,Default,,0,0,0,,es exactamente cómo me estaba acercando a
+Dialogue: 0,0:04:30.72,0:04:33.50,Default,,0,0,0,,la meditación. Meditaba durante una semana,
+Dialogue: 0,0:04:33.60,0:04:35.57,Default,,0,0,0,,no veía resultados y luego paraba durante
+Dialogue: 0,0:04:35.68,0:04:38.06,Default,,0,0,0,,un mes y luego lo intentaba de nuevo
+Dialogue: 0,0:04:38.16,0:04:40.69,Default,,0,0,0,,durante unos días y luego me desanimaba
+Dialogue: 0,0:04:40.80,0:04:43.01,Default,,0,0,0,,de nuevo y paraba durante otro mes y
+Dialogue: 0,0:04:43.12,0:04:45.25,Default,,0,0,0,,básicamente estaba colocando un ladrillo,
+Dialogue: 0,0:04:45.36,0:04:48.21,Default,,0,0,0,,alejándome, volviendo y luego durante semanas
+Dialogue: 0,0:04:48.31,0:04:50.53,Default,,0,0,0,,nada estaba sucediendo, volviendo a
+Dialogue: 0,0:04:50.63,0:04:52.53,Default,,0,0,0,,pongo otro ladrillo y entonces estaba
+Dialogue: 0,0:04:52.63,0:04:54.21,Default,,0,0,0,,preguntándome por qué no tenía algo grande,
+Dialogue: 0,0:04:54.31,0:04:57.09,Default,,0,0,0,,mención ya, ¿verdad? Pero entonces
+Dialogue: 0,0:04:57.19,0:04:58.77,Default,,0,0,0,,algo cambió cuando dejé de
+Dialogue: 0,0:04:58.87,0:05:01.41,Default,,0,0,0,,enfocarme en si manifesté dinero hoy,
+Dialogue: 0,0:05:01.51,0:05:04.21,Default,,0,0,0,,Y entonces comencé a disfrutar más del
+Dialogue: 0,0:05:04.31,0:05:07.01,Default,,0,0,0,,proceso. Comencé a hacer diferentes
+Dialogue: 0,0:05:07.12,0:05:09.57,Default,,0,0,0,,preguntas. ¿Cuánto tiempo puedo mantener
+Dialogue: 0,0:05:09.68,0:05:12.37,Default,,0,0,0,,la concentración. Fue el error número cuatro,
+Dialogue: 0,0:05:12.47,0:05:15.65,Default,,0,0,0,,meditar en modo supervivencia. Y fue el final
+Dialogue: 0,0:05:15.75,0:05:18.53,Default,,0,0,0,,del mes en creo que 2018 o algo así.
+Dialogue: 0,0:05:18.63,0:05:21.81,Default,,0,0,0,,Y estoy mirando mi cuenta bancaria y no
+Dialogue: 0,0:05:21.91,0:05:23.25,Default,,0,0,0,,tenía suficiente dinero para cubrir mis
+Dialogue: 0,0:05:23.36,0:05:26.13,Default,,0,0,0,,gastos. Así que mi corazón empezó a
+Dialogue: 0,0:05:26.24,0:05:28.77,Default,,0,0,0,,latir fuerte y mi pecho se puso tenso y
+Dialogue: 0,0:05:28.87,0:05:31.57,Default,,0,0,0,,sentí como si alguien me estuviera
+Dialogue: 0,0:05:31.68,0:05:35.01,Default,,0,0,0,,ahogando. Y en ese momento me sentaba
+Dialogue: 0,0:05:35.12,0:05:38.69,Default,,0,0,0,,y empezaba a meditar con la esperanza
+Dialogue: 0,0:05:38.80,0:05:43.17,Default,,0,0,0,,de que ese misterioso 10k apareciera
+Dialogue: 0,0:05:43.27,0:05:45.09,Default,,0,0,0,,Y estaba sentado tratando de
+Dialogue: 0,0:05:45.19,0:05:47.65,Default,,0,0,0,,visualizo el dinero mientras mi cuerpo está realmente
+Dialogue: 0,0:05:47.75,0:05:49.89,Default,,0,0,0,,en modo pánico.
+Dialogue: 0,0:05:50.00,0:05:53.50,Default,,0,0,0,,Soy abundante. Estoy agradecido. Pero muy
+Dialogue: 0,0:05:53.60,0:05:56.06,Default,,0,0,0,,en el fondo, sentía que me estaba mintiendo a mí mismo,
+Dialogue: 0,0:05:56.16,0:05:58.29,Default,,0,0,0,,como si estuviera fingiendo que estaba realmente
+Dialogue: 0,0:05:58.39,0:06:00.53,Default,,0,0,0,,agradecido mientras me ahogaba en el
+Dialogue: 0,0:06:00.63,0:06:03.57,Default,,0,0,0,,agua. Y en ese entonces, pensé
+Dialogue: 0,0:06:03.68,0:06:05.97,Default,,0,0,0,,que la meditación lo arreglaría. Pero aquí está
+Dialogue: 0,0:06:06.07,0:06:08.29,Default,,0,0,0,,lo que en realidad estaba haciendo.
+Dialogue: 0,0:06:08.39,0:06:11.97,Default,,0,0,0,,estaba meditando para conseguir dinero porque estaba
+Dialogue: 0,0:06:12.07,0:06:14.53,Default,,0,0,0,,desesperado. Y eso no es meditación.
+Dialogue: 0,0:06:14.63,0:06:17.65,Default,,0,0,0,,Eso es rezar con los ojos cerrados.
+Dialogue: 0,0:06:17.75,0:06:20.85,Default,,0,0,0,,Y entonces las enseñanzas del Dr. Joe finalmente
+Dialogue: 0,0:06:20.95,0:06:24.37,Default,,0,0,0,,me hicieron clic porque no puedes crear
+Dialogue: 0,0:06:24.47,0:06:27.89,Default,,0,0,0,,desde el modo de supervivencia. Así que cambié
+Dialogue: 0,0:06:28.00,0:06:30.93,Default,,0,0,0,,algo. Antes de empezar a meditar en
+Dialogue: 0,0:06:31.03,0:06:33.97,Default,,0,0,0,,modo de supervivencia, lo que hice primero fue
+Dialogue: 0,0:06:34.07,0:06:36.62,Default,,0,0,0,,un par de minutos de respiración cuadrada. La respiración
+Dialogue: 0,0:06:36.72,0:06:38.45,Default,,0,0,0,,cuadrada es así. Respiras para 4 segundos,
+Dialogue: 0,0:06:38.56,0:06:42.13,Default,,0,0,0,,retienes durante 4 segundos,
+Dialogue: 0,0:06:42.24,0:06:44.45,Default,,0,0,0,,luego exhala durante 4 segundos, tú
+Dialogue: 0,0:06:44.56,0:06:46.29,Default,,0,0,0,,retienes durante 4 segundos, y luego respira
+Dialogue: 0,0:06:46.39,0:06:48.77,Default,,0,0,0,,nuevamente. Y cuando usas esta caja para respirar,
+Dialogue: 0,0:06:48.87,0:06:50.93,Default,,0,0,0,,cuando tu corazón y mente están acelerados en este momento,
+Dialogue: 0,0:06:51.03,0:06:53.09,Default,,0,0,0,,en ese momento, tu frecuencia cardíaca se ralentiza y el
+Dialogue: 0,0:06:53.19,0:06:55.41,Default,,0,0,0,,pánico se calma y entonces mi cuerpo se relaja.
+Dialogue: 0,0:06:55.51,0:06:59.25,Default,,0,0,0,,Oh, okay. Estamos a salvo. Y entonces te alejas
+Dialogue: 0,0:06:59.36,0:07:01.73,Default,,0,0,0,,y ves la gran imagen de nuevo. Y después de hacer esto,
+Dialogue: 0,0:07:01.83,0:07:03.49,Default,,0,0,0,,luego comienzo mi meditación. Pero aquí está
+Dialogue: 0,0:07:03.59,0:07:06.29,Default,,0,0,0,,el cambio. Ya no medito para obtener dinero
+Dialogue: 0,0:07:06.39,0:07:09.33,Default,,0,0,0,,o nada más. Medito desde un estado de gratitud por lo que ya
+Dialogue: 0,0:07:09.43,0:07:13.73,Default,,0,0,0,,tengo. Y puedo sentir realmente esa gratitud ahora, literalmente
+Dialogue: 0,0:07:13.83,0:07:17.73,Default,,0,0,0,,sintiendo en mis huesos. No, por favor, universo, dame
+Dialogue: 0,0:07:17.83,0:07:20.37,Default,,0,0,0,,dinero. Sino que gracias, de verdad gracias
+Dialogue: 0,0:07:20.47,0:07:22.53,Default,,0,0,0,,por este techo sobre mi cabeza. Gracias mucho por
+Dialogue: 0,0:07:22.63,0:07:25.57,Default,,0,0,0,,mi familia sana, por mi
+Dialogue: 0,0:07:25.68,0:07:29.33,Default,,0,0,0,,cuerpo sano
+Dialogue: 0,0:07:29.43,0:07:32.29,Default,,0,0,0,,No, gracias por mi familia y mi salud
+Dialogue: 0,0:07:32.39,0:07:34.93,Default,,0,0,0,,Gracias por este momento
+Dialogue: 0,0:07:35.03,0:07:37.33,Default,,0,0,0,,en mi vida
+Dialogue: 0,0:07:37.43,0:07:40.77,Default,,0,0,0,,novia, por mis adorables perros. Gracias
+Dialogue: 0,0:07:40.87,0:07:43.57,Default,,0,0,0,,por lo que ya tengo aquí en mi
+Dialogue: 0,0:07:43.68,0:07:47.09,Default,,0,0,0,,vida. Y esa energía es lo que
+Dialogue: 0,0:07:47.19,0:07:49.49,Default,,0,0,0,,crea más en tu vida. No una
+Dialogue: 0,0:07:49.59,0:07:53.17,Default,,0,0,0,,búsqueda desesperada, sino un ser agradecido
+Dialogue: 0,0:07:53.27,0:07:56.21,Default,,0,0,0,,Así que no meditas para obtener
+Dialogue: 0,0:07:56.31,0:07:59.33,Default,,0,0,0,,abundancia. Meditas desde la abundancia
+Dialogue: 0,0:07:59.43,0:08:01.81,Default,,0,0,0,,y entonces todo lo demás seguirá. Y
+Dialogue: 0,0:08:01.91,0:08:04.62,Default,,0,0,0,,esto hizo una gran diferencia en mis resultados
+Dialogue: 0,0:08:04.72,0:08:07.33,Default,,0,0,0,,Y entonces, de la nada,
+Dialogue: 0,0:08:07.43,0:08:09.73,Default,,0,0,0,,el dinero simplemente siguió y
+Dialogue: 0,0:08:09.83,0:08:12.69,Default,,0,0,0,,fluyó de una manera que nunca esperaba
+Dialogue: 0,0:08:12.80,0:08:16.13,Default,,0,0,0,,que llegara. Pero incluso con todas estas
+Dialogue: 0,0:08:16.24,0:08:19.25,Default,,0,0,0,,mejoras, todavía estaba cometiendo un
+Dialogue: 0,0:08:19.36,0:08:22.29,Default,,0,0,0,,error final. Y el quinto y último
+Dialogue: 0,0:08:22.39,0:08:24.77,Default,,0,0,0,,error es que mi estado de ánimo en general
+Dialogue: 0,0:08:24.87,0:08:27.25,Default,,0,0,0,,no cambió fuera de mi meditación
+Dialogue: 0,0:08:27.36,0:08:29.41,Default,,0,0,0,,Esto es realmente importante
+Dialogue: 0,0:08:29.51,0:08:32.13,Default,,0,0,0,,y mucha gente también se lo pierde
+Dialogue: 0,0:08:32.24,0:08:35.10,Default,,0,0,0,,porque escucha lo ridículo que era
+Dialogue: 0,0:08:35.20,0:08:38.61,Default,,0,0,0,,Meditaba durante 30 minutos, creaba
+Dialogue: 0,0:08:38.71,0:08:40.85,Default,,0,0,0,,ese hermoso estado de gratitud y
+Dialogue: 0,0:08:40.95,0:08:43.34,Default,,0,0,0,,abundancia y paz que podía sentir en
+Dialogue: 0,0:08:43.44,0:08:46.37,Default,,0,0,0,,mi cuerpo y luego me subía a mi coche
+Dialogue: 0,0:08:46.48,0:08:48.77,Default,,0,0,0,,y luego pasaba las siguientes 15 horas
+Dialogue: 0,0:08:48.87,0:08:51.34,Default,,0,0,0,,reaccionando a cada pequeña cosa que
+Dialogue: 0,0:08:51.44,0:08:54.05,Default,,0,0,0,,me desencadenaba y no funciona así y
+Dialogue: 0,0:08:54.15,0:08:56.29,Default,,0,0,0,,debería haber sabido esto y
+Dialogue: 0,0:08:56.39,0:08:59.25,Default,,0,0,0,,esto es por qué el Dr. Joe Despensza recomienda
+Dialogue: 0,0:08:59.36,0:09:01.73,Default,,0,0,0,,meditar al menos tres veces al día.
+Dialogue: 0,0:09:01.83,0:09:05.41,Default,,0,0,0,,Así que tienes que cambiar tu identidad
+Dialogue: 0,0:09:05.51,0:09:07.65,Default,,0,0,0,,no solo en meditación, sino en cada
+Dialogue: 0,0:09:07.75,0:09:10.13,Default,,0,0,0,,momento de tu día. Así que la próxima vez
+Dialogue: 0,0:09:10.24,0:09:12.22,Default,,0,0,0,,que revises tu cuenta bancaria, ¿qué
+Dialogue: 0,0:09:12.32,0:09:14.37,Default,,0,0,0,,pensamientos pasan por tu mente y cuando
+Dialogue: 0,0:09:14.48,0:09:17.01,Default,,0,0,0,,enfrentas un desafío, ¿reaccionas en modo de supervivencia
+Dialogue: 0,0:09:17.12,0:09:19.81,Default,,0,0,0,,o respondes desde la creación!
+Dialogue: 0,0:09:19.91,0:09:23.50,Default,,0,0,0,,¿Te alejas y sales del modo de supervivencia?
+Dialogue: 0,0:09:23.60,0:09:26.45,Default,,0,0,0,,Y esto es importante porque no obtienes
+Dialogue: 0,0:09:26.55,0:09:29.34,Default,,0,0,0,,lo que quieres. Tú
+Dialogue: 0,0:09:29.44,0:09:33.17,Default,,0,0,0,,descubre quién eres. Y esto
+Dialogue: 0,0:09:33.27,0:09:35.81,Default,,0,0,0,,me llevó mucho tiempo darme cuenta. Lo
+Dialogue: 0,0:09:35.91,0:09:38.05,Default,,0,0,0,,universo no responde a lo que tratas
+Dialogue: 0,0:09:38.15,0:09:40.53,Default,,0,0,0,,de manifestar durante la meditación.
+Dialogue: 0,0:09:40.63,0:09:43.50,Default,,0,0,0,,El universo responde a tu estado de
+Dialogue: 0,0:09:43.60,0:09:46.77,Default,,0,0,0,,ser a lo largo de todo tu día. Creemos
+Dialogue: 0,0:09:46.87,0:09:48.93,Default,,0,0,0,,los pensamientos que seguimos pensando
+Dialogue: 0,0:09:49.03,0:09:52.37,Default,,0,0,0,,una y otra vez. Así que pregúntate
+Dialogue: 0,0:09:52.48,0:09:54.53,Default,,0,0,0,,ahora, ¿estás pensando en lucha, escasez
+Dialogue: 0,0:09:54.63,0:09:58.29,Default,,0,0,0,,o limitación? o ¿de verdad estás siendo
+Dialogue: 0,0:09:58.39,0:10:00.93,Default,,0,0,0,,la persona que ya tiene lo que deseas?
+Dialogue: 0,0:10:01.03,0:10:04.13,Default,,0,0,0,,Porque
+Dialogue: 0,0:10:04.24,0:10:06.69,Default,,0,0,0,,la meditación no se trata de tratar
+Dialogue: 0,0:10:06.79,0:10:09.73,Default,,0,0,0,,de conseguir algo. La meditación se
+Dialogue: 0,0:10:09.83,0:10:11.81,Default,,0,0,0,,trata de convertirse en alguien nuevo.
+Dialogue: 0,0:10:11.91,0:10:13.81,Default,,0,0,0,,Y cuando te conviertes en esa nueva
+Dialogue: 0,0:10:13.91,0:10:16.05,Default,,0,0,0,,persona y esto no solo ocurre en
+Dialogue: 0,0:10:16.15,0:10:18.69,Default,,0,0,0,,meditación, sino en cada momento de
+Dialogue: 0,0:10:18.79,0:10:21.73,Default,,0,0,0,,tu día, es cuando tu realidad externa
+Dialogue: 0,0:10:21.83,0:10:25.10,Default,,0,0,0,,no tiene más remedio que reconocerse
+Dialogue: 0,0:10:25.20,0:10:26.93,Default,,0,0,0,,ese es el momento en que todo
+Dialogue: 0,0:10:27.03,0:10:30.05,Default,,0,0,0,,comienza a cambiar. Así que espero que este video
+Dialogue: 0,0:10:30.15,0:10:32.29,Default,,0,0,0,,te haya ayudado a tener nuevas perspectivas
+Dialogue: 0,0:10:32.39,0:10:34.93,Default,,0,0,0,,sobre la meditación para ver dónde podrías estar
+Dialogue: 0,0:10:35.03,0:10:38.05,Default,,0,0,0,,cometiendo los mismos errores que yo hice. Entonces,
+Dialogue: 0,0:10:38.15,0:10:40.69,Default,,0,0,0,,por favor, haz las siguientes dos cosas. Primero,
+Dialogue: 0,0:10:40.79,0:10:42.77,Default,,0,0,0,,presiona el botón de suscribir porque comparto
+Dialogue: 0,0:10:42.87,0:10:44.93,Default,,0,0,0,,este tipo de perspectivas cada semana
+Dialogue: 0,0:10:45.03,0:10:47.41,Default,,0,0,0,,sobre la manifestación, la energía y
+Dialogue: 0,0:10:47.51,0:10:49.89,Default,,0,0,0,,sobre crear una vida que realmente quieras.
+Dialogue: 0,0:10:50.00,0:10:52.37,Default,,0,0,0,,Y en segundo lugar, deja un comentario y dime
+Dialogue: 0,0:10:52.48,0:10:55.01,Default,,0,0,0,,cuál de estos cinco errores
+Dialogue: 0,0:10:55.12,0:10:57.65,Default,,0,0,0,,resonó contigo más y cuál estabas cometiendo
+Dialogue: 0,0:10:57.75,0:10:59.50,Default,,0,0,0,,sin darte cuenta. Mira, la única forma de
+Dialogue: 0,0:10:59.60,0:11:03.10,Default,,0,0,0,,fallar en la meditación es el día en que dejas
+Dialogue: 0,0:11:03.20,0:11:05.50,Default,,0,0,0,,de practicar. Sigue experimentando cada
+Dialogue: 0,0:11:05.60,0:11:08.13,Default,,0,0,0,,día. Mantente en el juego. Ahora, aquí hay una
+Dialogue: 0,0:11:08.24,0:11:10.93,Default,,0,0,0,,lucha común. Te sientas a meditar y estás como,
+Dialogue: 0,0:11:11.03,0:11:12.77,Default,,0,0,0,,"Estoy bien, voy a meditar"
+Dialogue: 0,0:11:12.87,0:11:15.65,Default,,0,0,0,,"Okay, Voy a meditar"
+Dialogue: 0,0:11:15.75,0:11:18.62,Default,,0,0,0,,debería visualizar mi vida abundante.
+Dialogue: 0,0:11:18.72,0:11:21.25,Default,,0,0,0,,Así que tal vez tu visión sea un poco confusa
+Dialogue: 0,0:11:21.36,0:11:24.05,Default,,0,0,0,,un poco. Estás inventándolo sobre la marcha y
+Dialogue: 0,0:11:24.15,0:11:26.29,Default,,0,0,0,,no estás absolutamente claro sobre la imagen final
+Dialogue: 0,0:11:26.39,0:11:28.45,Default,,0,0,0,,que estás tratando de meditar. Y
+Dialogue: 0,0:11:28.55,0:11:31.25,Default,,0,0,0,,por eso creé una película mental. Y
+Dialogue: 0,0:11:31.36,0:11:33.41,Default,,0,0,0,,esa es una herramienta que te ayuda a aclarar
+Dialogue: 0,0:11:33.51,0:11:35.73,Default,,0,0,0,,tu visión antes de entrar en
+Dialogue: 0,0:11:35.83,0:11:37.89,Default,,0,0,0,,meditación. La película mental te ayuda a
+Dialogue: 0,0:11:38.00,0:11:39.97,Default,,0,0,0,,fijar ese destino, las imágenes exactas, los sentimientos y la identidad de
+Dialogue: 0,0:11:40.07,0:11:43.17,Default,,0,0,0,,la persona en la que te estás convirtiendo. Así que cuando
+Dialogue: 0,0:11:43.27,0:11:45.57,Default,,0,0,0,,te sientas a meditar, sabes exactamente qué estado elevado estás creando. Así que
+Dialogue: 0,0:11:45.67,0:11:47.97,Default,,0,0,0,,si quieres intentarlo, el enlace está abajo
+Dialogue: 0,0:11:48.07,0:11:50.62,Default,,0,0,0,,en la descripción. Si no,
+Dialogue: 0,0:11:50.72,0:11:52.85,Default,,0,0,0,,todo lo que te acabo de enseñar funciona por sí solo. Así que sigue practicando, sigue
+Dialogue: 0,0:11:52.95,0:11:55.41,Default,,0,0,0,,en el juego y simplemente hazlo. Así que
+Dialogue: 0,0:11:55.51,0:11:57.25,Default,,0,0,0,,deja de tratar de manifestar y comienza a ser el
+Dialogue: 0,0:11:57.36,0:11:59.97,Default,,0,0,0,,que quieres ser, sigue adelante.
+Dialogue: 0,0:12:00.07,0:12:02.62,Default,,0,0,0,,Mantén el ritmo y haz que suceda. Así que
+Dialogue: 0,0:12:02.72,0:12:05.41,Default,,0,0,0,,deja de tratar de manifestar y comienza a ser
+Dialogue: 0,0:12:05.51,0:12:08.62,Default,,0,0,0,,persona que ya lo es. Así que sigue
+Dialogue: 0,0:12:08.72,0:12:11.01,Default,,0,0,0,,con el buen trabajo. Los quiero a todos y nos vemos
+Dialogue: 0,0:12:11.12,0:12:13.67,Default,,0,0,0,,en el próximo
